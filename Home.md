@@ -34,7 +34,7 @@ Whenever the price break through a Bollinger band a certain % We declare a spike
 
 ### Target
 
-The bot set a certain % of profit as a target, usually is the lower price of the candle. A better target definition is yet to be set. In general the bot is not that greedy (is a shy boy) But until we don't get a more consistent target we will stick with. Remember! Consistency > greed.
+The bot set a certain % of profit as a target, usually is the lower price of the candle for shorts and the higher price for longs. A better target definition is yet to be set. In general the bot is not that greedy (is a shy boy) But until we don't get a more consistent target we will stick with. Remember! Consistency > greed.
 
 ### Stop loss
 
