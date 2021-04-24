@@ -16,7 +16,7 @@ The market action is based in human (and human programed bots) behavior so its m
 
 **Bollinger bands.**
 
-The [bollinger bands](https://www.investopedia.com/terms/b/bollingerbands.asp) are a simple tools made by the SMA of the price (the close price of a candle) bounded by its standard deviation, so for a price _p_ we have the center _SMA(p)_, the upper band _SMA(p)+k*sd(p)_ and the lower band _SMA(p)-k*sd(p)_, Where k is a parameter of election (ussually _k=2_). Is a pretty good indicator because price tend to bounce between the bands. So when a price break off a Bollinger band the price usually tend to invert the movement in ranging markets.
+The [bollinger bands](https://www.investopedia.com/terms/b/bollingerbands.asp) are a simple tools made by the SMA of the price (the close price of a candle) bounded by its standard deviation. So for a price _p_ we have the center _SMA(p)_, the upper band _SMA(p)+k*sd(p)_ and the lower band _SMA(p)-k*sd(p)_, Where k is a parameter of election (ussually _k=2_). Is a pretty good indicator because price tend to bounce between the bands. So when a price break off a Bollinger band the price usually tend to invert the movement in ranging markets.
 
 **EMA**
 
