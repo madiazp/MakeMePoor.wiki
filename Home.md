@@ -2,7 +2,7 @@
 ## Philosophy
 This project consist in make a bot that generate a little income passively by trading different digital assets by using a fixed strategy. This project is mostly for fun and educational purposes but it is also fueled by greed. The general idea is maintain the strategy simple and elegant, guided by statistics and historical behavior of the market, nothing more. These ideas are based on the developers intuition and not in any serious investigation.
 
-In the first version we use the bitfinex API to trade cryptocurrency tickets. We use margin to access to short and long positions capabilities.
+In the first version we use the [Bitfinex API](https://docs.bitfinex.com/docs) to trade cryptocurrency tickets. We use margin to access to short and long positions capabilities.
 
 ## Fundamentals
 
