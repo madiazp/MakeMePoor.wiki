@@ -40,3 +40,9 @@ The bot set a certain % of profit as a target, usually is the lower price of the
 
 A stop loss is set for every trade. The stop loss is executed by the bot and is not included in the position open on bitfinex.
 
+### Structure
+
+The app is build as:
+
+
+
