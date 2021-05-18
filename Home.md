@@ -40,7 +40,11 @@ The bot set a certain % of profit as a target, usually is the lower price of the
 
 A stop loss is set for every trade. The stop loss is executed by the bot and is not included in the position open on bitfinex.
 
-### Structure
+### Stall Market liquidation (EMA-stop)
+
+There are some moments where the market stall or have indecision movement. This moments are detected when *in an ongoing trade* the price cross the EMA a trigger-amount of times (3 times for example) inside the Bollinger bands. If the stall is detected the position is liquidated since the indicators are distorted and is more difficult to met the target price.
+
+## Structure
 
 The app is build as:
 
