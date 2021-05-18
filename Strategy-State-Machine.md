@@ -1,4 +1,4 @@
-## Startegy State Machine
+## Strategy State Machine
 
 ![](https://github.com/madiazp/MakeMePoor/blob/develop/assets/Untitled%20Diagram(8).png)
 
