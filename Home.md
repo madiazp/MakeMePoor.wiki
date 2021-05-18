@@ -54,9 +54,9 @@ Where:
 
 * Comms is the module for communication with the external API REST (bitfinex), retrieve the candles and make the orders.
 * Engine is the module where the CoinChannel is defined. The CoinChannel is a stand-alone struct that have the inner state of a market running a strategy. It has its funds, symbol, time frame, indicators span, market state, targets, and params.
-* Strategy is where the state machine of a CoinChannel is defined and it operate by the main strategy of the bot. It provides different detectors and use the indicator to make decision. The Strategy module is agnostic of what CoinChannel is running it and itself is stateless.
+* Strategy is where the state machine of a CoinChannel is defined and operates by the main strategy of the bot. It provides different detectors and use the indicator to make the market decisions. The Strategy module is agnostic of what CoinChannel is running it and itself is stateless.
 * Indicators is where the different mathematics tools are defined. Is used by the Strategy module to make decision and define detectors of events.
-* Utils is a module where various utilities are defined, such a text format, display and alert functions, and everithing that is used in the code but is not part of the mechanical parts.
-* Storage is a module that provided the helpers that provide persistence to the data. 
+* Utils is a module where various utilities are defined, such as text format, display and alert functions, and everything that is used in the code but is not part of any mechanical part.
+* Storage is a module where the helpers, that provide persistence to the data, are defined. 
 
 
