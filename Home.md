@@ -22,11 +22,17 @@ The [bollinger bands](https://www.investopedia.com/terms/b/bollingerbands.asp) a
 
 The [Exponential Moving Average](https://www.investopedia.com/terms/e/ema.asp) is a famous indicator in market movement used to check for trending market (movements below or above it), a resistance or support point, and a home point, where price tend not to move so far away from it except in high volatility times.
 
+**ATR**
+
+The [Avarage True Range](https://www.investopedia.com/terms/a/atr.asp) is an indicator that measure volatility in the latest prices. It can be use to set a target since you can expect(probabilistic) how much the candles can change.
+
 ## Strategy
 
 ### Conditions
 
-We use Bollinger Band as a event driver and the EMA as a market movement indicator. In this version we operate only in ranging markets.
+We use Bollinger Band as a event driver and the EMA as a market movement indicator.
+### Market
+We use a Multi timeframe EMA to set the movement of the market. If a faster ema is above the lower (lets say a 15 min ema vs 1 hour ema) we say that the market is trending up and only long position can be oppened. Otherwise we say the market is trending down and only short positions can be oppened.
 
 ### Spikes
 
@@ -34,19 +40,15 @@ Whenever the price break through a Bollinger band a certain % We declare a spike
 
 ### Target
 
-The bot set a certain % of profit as a target, usually is the lower price of the candle for shorts and the higher price for longs. A better target definition is yet to be set. In general the bot is not that greedy (is a shy boy) And until we don't get a more consistent target we will stick with. Remember! Consistency > greed.
+The bot set a certain % the ATR indicator as a target. At the moment is adjusted as 2 times the current ATR.
 
 ### Stop loss
 
-A stop loss is set for every trade. The stop loss is executed by the bot and is not included in the position open on bitfinex.
-
-### Stall Market liquidation (EMA-stop)
-
-There are some moments where the market stall or have indecision movement. This moments are detected when *in an ongoing trade* the price cross the EMA a trigger-amount of times (3 times for example) inside the Bollinger bands. If the stall is detected the position is liquidated since the indicators are distorted and is more difficult to met the target price.
+A stop loss is set for every trade. The stop loss is executed by the bot and is not included in the position open on bitfinex and it set as -1.5 the ATR.
 
 ## Structure
 
-The app is build as:
+The app is structured as:
 
 ![flow](https://github.com/madiazp/MakeMePoor/blob/develop/assets/flow.png)
 
