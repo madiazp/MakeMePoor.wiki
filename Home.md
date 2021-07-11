@@ -6,13 +6,9 @@ In the first version we use the [Bitfinex API](https://docs.bitfinex.com/docs) t
 
 ## Fundamentals
 
-### Market Movement
-
-We recognize that a market have 2 fundamental movements: ranging and trending. When a market is ranging in a span of time the lows and highs do not increase or decrease consistently, but instead draw a horizontal zig-zag bounded in a tunnel and move below and above the average price. The trending market instead have a clear movement. The highs are more high and the lows are more low each time. Usually they price move bellow or above the avarage price depending of the movement of the trending.
-
 ### Statistics behavior
 
-The market action is based in human (and human programed bots) behavior so its movement is mostly random and unpredictable, and whomever who thinks different is a fool (fight me). But is bounded somehow in statistic parameters. As we state is impossible to be right 100% of the times but we need to only be 50%+ right, and if in those 50% times we make a profit bigger than the other 50% losses we are good. So in order to ensure a good strategy we need to base it in a somewhat consistent statistic tools. We choose 2 different tools: Bollinger bands and EMAs.
+The market action is based in human (and human programed bots) behavior so its movement is mostly random and unpredictable, and whomever who thinks different is a fool (fight me). But is bounded somehow in statistic parameters. As we state is impossible to be right 100% of the times but we need to only be 50%+ right, and if in those 50% times we make a profit bigger than the other 50% losses we are good. So in order to ensure a good strategy we need to base it in a somewhat consistent statistic tools. We choose 3 different tools: Bollinger bands, EMAs and ATR.
 
 **Bollinger bands.**
 
